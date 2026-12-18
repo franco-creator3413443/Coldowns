@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "coldowns",
+  "version": "${version}",
+  "name": "Coldowns",
+  "description": "HUD configurable de cooldowns para Valterion.net.",
+  "authors": ["franco-creator3413443"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.franco.coldowns.ColdownsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
